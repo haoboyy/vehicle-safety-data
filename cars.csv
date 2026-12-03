@@ -1,0 +1,22 @@
+make,model,fe_make,fe_pattern,nhtsa_pattern
+FORD,F-150,Ford,^F150(?! Lightning),^F-150(?! LIGHTNING)
+FORD,EXPLORER,Ford,^Explorer,^EXPLORER(?! SPORT)
+FORD,MUSTANG MACH-E,Ford,^Mustang Mach-E,^MUSTANG MACH-E
+CHEVROLET,SILVERADO 1500,Chevrolet,^Silverado(?! EV),^SILVERADO 1500
+CHEVROLET,EQUINOX,Chevrolet,^Equinox(?! EV),^EQUINOX(?! EV)
+CHEVROLET,BOLT EV,Chevrolet,^Bolt EV,^BOLT EV
+RAM,1500,Ram,^1500(?! Classic),^1500(?! CLASSIC)
+RAM,PROMASTER CITY,Ram,^ProMaster City,^PROMASTER CITY
+TOYOTA,RAV4,Toyota,^RAV4,^RAV4
+TOYOTA,CAMRY,Toyota,^Camry,^CAMRY
+TOYOTA,TACOMA,Toyota,^Tacoma,^TACOMA
+HONDA,CR-V,Honda,^CR-V,^CR-V
+HONDA,CIVIC,Honda,^Civic,^CIVIC
+HONDA,ACCORD,Honda,^Accord,^ACCORD
+TESLA,MODEL 3,Tesla,^Model 3,^MODEL 3
+TESLA,MODEL Y,Tesla,^Model Y,^MODEL Y
+HYUNDAI,TUCSON,Hyundai,^Tucson,^TUCSON
+HYUNDAI,IONIQ 5,Hyundai,^Ioniq 5,^IONIQ 5
+KIA,TELLURIDE,Kia,^Telluride,^TELLURIDE
+NISSAN,ROGUE,Nissan,^Rogue(?! Sport),^ROGUE(?! SPORT)
+JEEP,GRAND CHEROKEE,Jeep,^Grand Cherokee(?! L\b),^GRAND CHEROKEE(?! L\b)
